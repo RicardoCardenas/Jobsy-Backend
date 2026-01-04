@@ -1,0 +1,1073 @@
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\appsettings.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.exe
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\MediatR.dll
+D:\Escritorio\practicaWEB-backend\Jobsy\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\appsettings.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.exe
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\MediatR.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+D:\Escritorio\project-Aplicaciones Web\backend-project\Jobsy\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\appsettings.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.exe
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\MediatR.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.sourcelink.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Core.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Fonts.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokenization.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokens.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\JWT.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\BCrypt.Net-Next.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Escritorio\project-Aplicaciones Web\IA\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\appsettings.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.exe
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\BCrypt.Net-Next.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\JWT.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\MediatR.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Fonts.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokenization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\backend-app-68795724639ef4bf8b3c340539b5c3ded0c97e2c\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\appsettings.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.exe
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authorization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Server.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Web.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cors.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Features.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Results.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Identity.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Localization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Metadata.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Razor.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Rewrite.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Routing.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Session.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.WebSockets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.CSharp.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Features.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Hosting.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Http.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Identity.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Localization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.ObjectPool.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.WebEncoders.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.JSInterop.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Net.Http.Headers.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.VisualBasic.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.VisualBasic.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Win32.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Win32.Registry.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\mscorlib.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\netstandard.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.AppContext.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Buffers.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Concurrent.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Immutable.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.NonGeneric.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Specialized.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.Annotations.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.DataAnnotations.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.EventBasedAsync.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.TypeConverter.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Configuration.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Console.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.Common.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.DataSetExtensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Contracts.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Debug.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.EventLog.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Process.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.StackTrace.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Tools.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.TraceSource.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Tracing.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Drawing.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Drawing.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Dynamic.Runtime.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Formats.Asn1.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Formats.Tar.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.Calendars.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.Brotli.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.FileSystem.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.ZipFile.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.AccessControl.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.DriveInfo.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.Watcher.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.IsolatedStorage.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.MemoryMappedFiles.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipelines.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipes.AccessControl.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipes.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.UnmanagedMemoryStream.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Expressions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Parallel.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Queryable.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Memory.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Http.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Http.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.HttpListener.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Mail.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.NameResolution.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.NetworkInformation.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Ping.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Quic.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Requests.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Security.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.ServicePoint.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Sockets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebClient.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebHeaderCollection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebProxy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebSockets.Client.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebSockets.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Numerics.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Numerics.Vectors.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ObjectModel.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.DispatchProxy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.ILGeneration.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.Lightweight.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Metadata.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.TypeExtensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.Reader.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.ResourceManager.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.Writer.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.CompilerServices.VisualC.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Handles.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.JavaScript.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Intrinsics.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Loader.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Numerics.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Formatters.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Xml.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.AccessControl.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Claims.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Algorithms.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Cng.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Csp.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Encoding.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.OpenSsl.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Xml.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Principal.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Principal.Windows.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.SecureString.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ServiceModel.Web.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ServiceProcess.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.CodePages.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encodings.Web.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.RegularExpressions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Channels.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Overlapped.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.RateLimiting.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Dataflow.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Parallel.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Thread.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.ThreadPool.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Timer.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Transactions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Transactions.Local.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ValueTuple.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Web.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Web.HttpUtility.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Windows.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.Linq.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.ReaderWriter.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.Serialization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XDocument.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XmlDocument.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XmlSerializer.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XPath.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XPath.XDocument.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\refs\WindowsBase.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\JWT.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\MediatR.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Core.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Fonts.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokenization.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokens.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.sourcelink.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+C:\Users\Ricardo\Downloads\JUEGO_GAMELab\JUEGO_GAMELab\backend-app\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\appsettings.Development.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\appsettings.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.staticwebassets.endpoints.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.exe
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.deps.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.runtimeconfig.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Antiforgery.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.BearerToken.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Cookies.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authentication.OAuth.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authorization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Authorization.Policy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Authorization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Endpoints.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Forms.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Server.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Components.Web.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.CookiePolicy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cors.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.DataProtection.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Diagnostics.HealthChecks.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HostFiltering.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Html.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Connections.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Features.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Http.Results.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpLogging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpOverrides.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.HttpsPolicy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Identity.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Localization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Localization.Routing.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Metadata.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Cors.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Formatters.Xml.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Localization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.Razor.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.RazorPages.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.OutputCaching.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.RateLimiting.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Razor.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Razor.Runtime.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.RequestDecompression.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCaching.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.ResponseCompression.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Rewrite.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Routing.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Routing.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.HttpSys.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.IIS.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.IISIntegration.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.Session.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Common.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.StaticAssets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.StaticFiles.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.WebSockets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.AspNetCore.WebUtilities.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.CSharp.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Binder.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Ini.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.KeyPerFile.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Configuration.Xml.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Diagnostics.HealthChecks.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Features.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Composite.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Hosting.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Http.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Identity.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Identity.Stores.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Localization.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Localization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Configuration.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Console.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.Debug.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.EventLog.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.EventSource.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Logging.TraceSource.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.ObjectPool.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.DataAnnotations.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Options.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Extensions.WebEncoders.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.JSInterop.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Net.Http.Headers.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.VisualBasic.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.VisualBasic.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Win32.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\Microsoft.Win32.Registry.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\mscorlib.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\netstandard.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.AppContext.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Buffers.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Concurrent.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Immutable.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.NonGeneric.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Collections.Specialized.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.Annotations.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.DataAnnotations.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.EventBasedAsync.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ComponentModel.TypeConverter.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Configuration.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Console.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.Common.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.DataSetExtensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Data.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Contracts.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Debug.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.DiagnosticSource.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.EventLog.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.FileVersionInfo.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Process.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.StackTrace.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.TextWriterTraceListener.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Tools.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.TraceSource.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Diagnostics.Tracing.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Drawing.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Drawing.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Dynamic.Runtime.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Formats.Asn1.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Formats.Tar.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.Calendars.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Globalization.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.Brotli.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.FileSystem.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Compression.ZipFile.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.AccessControl.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.DriveInfo.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.FileSystem.Watcher.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.IsolatedStorage.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.MemoryMappedFiles.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipelines.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipes.AccessControl.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.Pipes.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.IO.UnmanagedMemoryStream.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Expressions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Parallel.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Linq.Queryable.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Memory.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Http.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Http.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.HttpListener.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Mail.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.NameResolution.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.NetworkInformation.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Ping.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Quic.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Requests.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Security.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.ServicePoint.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.Sockets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebClient.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebHeaderCollection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebProxy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebSockets.Client.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Net.WebSockets.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Numerics.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Numerics.Vectors.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ObjectModel.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.DispatchProxy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.ILGeneration.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Emit.Lightweight.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Metadata.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Reflection.TypeExtensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.Reader.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.ResourceManager.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Resources.Writer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.CompilerServices.Unsafe.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.CompilerServices.VisualC.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Handles.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.JavaScript.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Intrinsics.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Loader.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Numerics.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Formatters.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Runtime.Serialization.Xml.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.AccessControl.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Claims.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Algorithms.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Cng.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Csp.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Encoding.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.OpenSsl.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.X509Certificates.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Cryptography.Xml.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Principal.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.Principal.Windows.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Security.SecureString.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ServiceModel.Web.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ServiceProcess.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.CodePages.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encoding.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Encodings.Web.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Text.RegularExpressions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Channels.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Overlapped.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.RateLimiting.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Dataflow.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Tasks.Parallel.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Thread.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.ThreadPool.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Threading.Timer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Transactions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Transactions.Local.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.ValueTuple.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Web.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Web.HttpUtility.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Windows.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.Linq.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.ReaderWriter.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.Serialization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XDocument.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XmlDocument.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XmlSerializer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XPath.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\System.Xml.XPath.XDocument.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\refs\WindowsBase.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\BCrypt.Net-Next.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\BouncyCastle.Cryptography.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Google.Protobuf.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\JWT.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\K4os.Compression.LZ4.Streams.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\K4os.Hash.xxHash.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\MediatR.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\MySql.Data.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\MySql.EntityFrameworkCore.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Core.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Fonts.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokenization.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\UglyToad.PdfPig.Tokens.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\ZstdSharp.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\comerr64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\gssapi64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\k5sprt64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krb5_64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win-x64\native\krbcc64.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.AssemblyReference.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfoInputs.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.AssemblyInfo.cs
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.CoreCompileInputs.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cs
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.MvcApplicationPartsAssemblyInfo.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.sourcelink.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\scopedcss\bundle\Jobsy.styles.css
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.csproj.Up2Date
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\refint\Jobsy.dll
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.pdb
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\Jobsy.genruntimeconfig.cache
+D:\Escritorio\PROYECTO - APP MOVILE\backend2.0\backend-app\Jobsy\obj\Debug\net9.0\ref\Jobsy.dll
